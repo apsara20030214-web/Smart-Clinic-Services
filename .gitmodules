@@ -1,0 +1,9 @@
+[submodule "appointment-service"]
+	path = appointment-service
+	url = https://github.com/apsara20030214-web/smart-clinic-appointment-service.git
+[submodule "doctor-service"]
+	path = doctor-service
+	url = https://github.com/apsara20030214-web/smart-clinic-doctor-service.git
+[submodule "patient-service"]
+	path = patient-service
+	url = https://github.com/apsara20030214-web/smart-clinic-patient-service.git
